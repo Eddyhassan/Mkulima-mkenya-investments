@@ -1,0 +1,3 @@
+function pay(){
+alert("M-Pesa payment starting...");
+}
